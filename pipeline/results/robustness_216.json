@@ -1,0 +1,93 @@
+{
+ "scenarios": {
+  "Baseline": {
+   "silhouette": 0.399,
+   "sizes": [
+    86,
+    90,
+    40
+   ],
+   "ARI": 1.0
+  },
+  "A": {
+   "silhouette": 0.418,
+   "sizes": [
+    95,
+    82,
+    39
+   ],
+   "ARI": 0.85
+  },
+  "B": {
+   "silhouette": 0.395,
+   "sizes": [
+    40,
+    76,
+    100
+   ],
+   "ARI": 0.71
+  },
+  "A+B": {
+   "silhouette": 0.398,
+   "sizes": [
+    83,
+    93,
+    40
+   ],
+   "ARI": 0.7
+  },
+  "C": {
+   "silhouette": 0.396,
+   "sizes": [
+    91,
+    85,
+    40
+   ],
+   "ARI": 0.8
+  },
+  "D": {
+   "silhouette": 0.612,
+   "sizes": [
+    28,
+    158,
+    30
+   ],
+   "ARI": 0.34
+  }
+ },
+ "methods": {
+  "Ward3": {
+   "silhouette": 0.378,
+   "CH": 153.1,
+   "DB": 0.897,
+   "ARI": 0.64,
+   "sizes": [
+    116,
+    40,
+    60
+   ]
+  },
+  "GMM3": {
+   "silhouette": 0.349,
+   "CH": 123.7,
+   "DB": 0.935,
+   "ARI": 0.46,
+   "sizes": [
+    132,
+    43,
+    41
+   ]
+  },
+  "KMeans3": {
+   "silhouette": 0.399,
+   "CH": 167.3,
+   "DB": 0.904,
+   "ARI": 1.0,
+   "sizes": [
+    86,
+    90,
+    40
+   ]
+  }
+ }
+}

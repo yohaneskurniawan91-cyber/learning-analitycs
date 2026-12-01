@@ -1,0 +1,44 @@
+{
+ "Mid Exam": {
+  "Total actions": {
+   "low": 0.196,
+   "high": 0.099
+  },
+  "Engagement Score": {
+   "low": 0.293,
+   "high": 0.139
+  },
+  "Active calendar days": {
+   "low": 0.222,
+   "high": 0.094
+  }
+ },
+ "Final Exam": {
+  "Total actions": {
+   "low": 0.226,
+   "high": 0.046
+  },
+  "Engagement Score": {
+   "low": 0.338,
+   "high": 0.027
+  },
+  "Active calendar days": {
+   "low": 0.245,
+   "high": -0.007
+  }
+ },
+ "Assignment grade": {
+  "Total actions": {
+   "low": 0.144,
+   "high": 0.148
+  },
+  "Engagement Score": {
+   "low": 0.342,
+   "high": 0.356
+  },
+  "Active calendar days": {
+   "low": 0.199,
+   "high": 0.204
+  }
+ }
+}
