@@ -1,0 +1,398 @@
+[
+ {
+  "indicator": "Total actions",
+  "outcome": "Mid Exam",
+  "n": 182,
+  "rho_partial": 0.178,
+  "ci95": [
+   0.043,
+   0.308
+  ],
+  "p": 0.0178,
+  "q": 0.087
+ },
+ {
+  "indicator": "Total actions",
+  "outcome": "Final Exam",
+  "n": 175,
+  "rho_partial": 0.185,
+  "ci95": [
+   0.035,
+   0.325
+  ],
+  "p": 0.0159,
+  "q": 0.084
+ },
+ {
+  "indicator": "Total actions",
+  "outcome": "Assignment grade",
+  "n": 215,
+  "rho_partial": 0.147,
+  "ci95": [
+   0.013,
+   0.271
+  ],
+  "p": 0.0338,
+  "q": 0.124
+ },
+ {
+  "indicator": "Regularity (sessions)",
+  "outcome": "Mid Exam",
+  "n": 182,
+  "rho_partial": 0.094,
+  "ci95": [
+   -0.045,
+   0.225
+  ],
+  "p": 0.2141,
+  "q": 0.452
+ },
+ {
+  "indicator": "Regularity (sessions)",
+  "outcome": "Final Exam",
+  "n": 175,
+  "rho_partial": -0.004,
+  "ci95": [
+   -0.153,
+   0.144
+  ],
+  "p": 0.958,
+  "q": 1.0
+ },
+ {
+  "indicator": "Regularity (sessions)",
+  "outcome": "Assignment grade",
+  "n": 215,
+  "rho_partial": 0.137,
+  "ci95": [
+   0.004,
+   0.261
+  ],
+  "p": 0.0473,
+  "q": 0.149
+ },
+ {
+  "indicator": "Breadth",
+  "outcome": "Mid Exam",
+  "n": 182,
+  "rho_partial": 0.067,
+  "ci95": [
+   -0.047,
+   0.187
+  ],
+  "p": 0.3749,
+  "q": 0.673
+ },
+ {
+  "indicator": "Breadth",
+  "outcome": "Final Exam",
+  "n": 175,
+  "rho_partial": -0.022,
+  "ci95": [
+   -0.141,
+   0.101
+  ],
+  "p": 0.7782,
+  "q": 0.981
+ },
+ {
+  "indicator": "Breadth",
+  "outcome": "Assignment grade",
+  "n": 215,
+  "rho_partial": 0.103,
+  "ci95": [
+   -0.035,
+   0.243
+  ],
+  "p": 0.1378,
+  "q": 0.379
+ },
+ {
+  "indicator": "Assignment share",
+  "outcome": "Mid Exam",
+  "n": 182,
+  "rho_partial": -0.021,
+  "ci95": [
+   -0.159,
+   0.121
+  ],
+  "p": 0.7837,
+  "q": 0.988
+ },
+ {
+  "indicator": "Assignment share",
+  "outcome": "Final Exam",
+  "n": 175,
+  "rho_partial": -0.025,
+  "ci95": [
+   -0.181,
+   0.127
+  ],
+  "p": 0.7435,
+  "q": 0.924
+ },
+ {
+  "indicator": "Assignment share",
+  "outcome": "Assignment grade",
+  "n": 215,
+  "rho_partial": -0.007,
+  "ci95": [
+   -0.143,
+   0.13
+  ],
+  "p": 0.9253,
+  "q": 0.992
+ },
+ {
+  "indicator": "Engagement Score",
+  "outcome": "Mid Exam",
+  "n": 182,
+  "rho_partial": 0.294,
+  "ci95": [
+   0.181,
+   0.412
+  ],
+  "p": 0.0001,
+  "q": 0.001
+ },
+ {
+  "indicator": "Engagement Score",
+  "outcome": "Final Exam",
+  "n": 175,
+  "rho_partial": 0.263,
+  "ci95": [
+   0.122,
+   0.399
+  ],
+  "p": 0.0005,
+  "q": 0.006
+ },
+ {
+  "indicator": "Engagement Score",
+  "outcome": "Assignment grade",
+  "n": 215,
+  "rho_partial": 0.351,
+  "ci95": [
+   0.209,
+   0.47
+  ],
+  "p": 0.0,
+  "q": 0.0
+ },
+ {
+  "indicator": "Night share",
+  "outcome": "Mid Exam",
+  "n": 182,
+  "rho_partial": 0.001,
+  "ci95": [
+   -0.165,
+   0.155
+  ],
+  "p": 0.9924,
+  "q": 1.0
+ },
+ {
+  "indicator": "Night share",
+  "outcome": "Final Exam",
+  "n": 175,
+  "rho_partial": -0.024,
+  "ci95": [
+   -0.178,
+   0.123
+  ],
+  "p": 0.7557,
+  "q": 0.944
+ },
+ {
+  "indicator": "Night share",
+  "outcome": "Assignment grade",
+  "n": 215,
+  "rho_partial": 0.093,
+  "ci95": [
+   -0.041,
+   0.232
+  ],
+  "p": 0.1807,
+  "q": 0.442
+ },
+ {
+  "indicator": "Late share",
+  "outcome": "Mid Exam",
+  "n": 182,
+  "rho_partial": -0.047,
+  "ci95": [
+   -0.188,
+   0.091
+  ],
+  "p": 0.5367,
+  "q": 0.805
+ },
+ {
+  "indicator": "Late share",
+  "outcome": "Final Exam",
+  "n": 175,
+  "rho_partial": -0.055,
+  "ci95": [
+   -0.194,
+   0.086
+  ],
+  "p": 0.4769,
+  "q": 0.749
+ },
+ {
+  "indicator": "Late share",
+  "outcome": "Assignment grade",
+  "n": 215,
+  "rho_partial": 0.035,
+  "ci95": [
+   -0.093,
+   0.166
+  ],
+  "p": 0.6168,
+  "q": 0.885
+ },
+ {
+  "indicator": "Weekend share",
+  "outcome": "Mid Exam",
+  "n": 182,
+  "rho_partial": 0.025,
+  "ci95": [
+   -0.117,
+   0.167
+  ],
+  "p": 0.7435,
+  "q": 0.917
+ },
+ {
+  "indicator": "Weekend share",
+  "outcome": "Final Exam",
+  "n": 175,
+  "rho_partial": 0.005,
+  "ci95": [
+   -0.142,
+   0.148
+  ],
+  "p": 0.9469,
+  "q": 0.995
+ },
+ {
+  "indicator": "Weekend share",
+  "outcome": "Assignment grade",
+  "n": 215,
+  "rho_partial": 0.08,
+  "ci95": [
+   -0.063,
+   0.215
+  ],
+  "p": 0.2512,
+  "q": 0.488
+ },
+ {
+  "indicator": "Active calendar days",
+  "outcome": "Mid Exam",
+  "n": 182,
+  "rho_partial": 0.197,
+  "ci95": [
+   0.052,
+   0.32
+  ],
+  "p": 0.0087,
+  "q": 0.057
+ },
+ {
+  "indicator": "Active calendar days",
+  "outcome": "Final Exam",
+  "n": 175,
+  "rho_partial": 0.174,
+  "ci95": [
+   0.025,
+   0.32
+  ],
+  "p": 0.0232,
+  "q": 0.096
+ },
+ {
+  "indicator": "Active calendar days",
+  "outcome": "Assignment grade",
+  "n": 215,
+  "rho_partial": 0.203,
+  "ci95": [
+   0.067,
+   0.324
+  ],
+  "p": 0.0032,
+  "q": 0.026
+ },
+ {
+  "indicator": "Weekly regularity Rw",
+  "outcome": "Mid Exam",
+  "n": 182,
+  "rho_partial": 0.064,
+  "ci95": [
+   -0.079,
+   0.2
+  ],
+  "p": 0.3958,
+  "q": 0.687
+ },
+ {
+  "indicator": "Weekly regularity Rw",
+  "outcome": "Final Exam",
+  "n": 175,
+  "rho_partial": 0.105,
+  "ci95": [
+   -0.047,
+   0.24
+  ],
+  "p": 0.1742,
+  "q": 0.426
+ },
+ {
+  "indicator": "Weekly regularity Rw",
+  "outcome": "Assignment grade",
+  "n": 215,
+  "rho_partial": 0.136,
+  "ci95": [
+   -0.008,
+   0.266
+  ],
+  "p": 0.0497,
+  "q": 0.156
+ },
+ {
+  "indicator": "Circadian concentration R",
+  "outcome": "Mid Exam",
+  "n": 182,
+  "rho_partial": -0.027,
+  "ci95": [
+   -0.177,
+   0.126
+  ],
+  "p": 0.7238,
+  "q": 0.892
+ },
+ {
+  "indicator": "Circadian concentration R",
+  "outcome": "Final Exam",
+  "n": 175,
+  "rho_partial": 0.064,
+  "ci95": [
+   -0.081,
+   0.223
+  ],
+  "p": 0.4079,
+  "q": 0.687
+ },
+ {
+  "indicator": "Circadian concentration R",
+  "outcome": "Assignment grade",
+  "n": 215,
+  "rho_partial": -0.088,
+  "ci95": [
+   -0.219,
+   0.053
+  ],
+  "p": 0.2054,
+  "q": 0.442
+ }
+]

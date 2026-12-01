@@ -1,0 +1,76 @@
+{
+ "Mid Exam": {
+  "n_missing": 34,
+  "comparison": {
+   "Total actions": {
+    "median_observed": 101.5,
+    "median_missing": 90.5,
+    "p_mannwhitney": 0.2654,
+    "n_missing": 34
+   },
+   "Active calendar days": {
+    "median_observed": 38.0,
+    "median_missing": 35.0,
+    "p_mannwhitney": 0.0559,
+    "n_missing": 34
+   },
+   "Engagement Score": {
+    "median_observed": 58.45,
+    "median_missing": 56.6,
+    "p_mannwhitney": 0.0114,
+    "n_missing": 34
+   },
+   "Regularity (sessions)": {
+    "median_observed": 0.818,
+    "median_missing": 0.818,
+    "p_mannwhitney": 0.1867,
+    "n_missing": 34
+   },
+   "Assignment share": {
+    "median_observed": 0.742,
+    "median_missing": 0.763,
+    "p_mannwhitney": 0.4222,
+    "n_missing": 34
+   }
+  }
+ },
+ "Final Exam": {
+  "n_missing": 41,
+  "comparison": {
+   "Total actions": {
+    "median_observed": 103.0,
+    "median_missing": 87.0,
+    "p_mannwhitney": 0.0121,
+    "n_missing": 41
+   },
+   "Active calendar days": {
+    "median_observed": 38.0,
+    "median_missing": 34.0,
+    "p_mannwhitney": 0.0002,
+    "n_missing": 41
+   },
+   "Engagement Score": {
+    "median_observed": 58.9,
+    "median_missing": 53.8,
+    "p_mannwhitney": 0.0,
+    "n_missing": 41
+   },
+   "Regularity (sessions)": {
+    "median_observed": 0.818,
+    "median_missing": 0.818,
+    "p_mannwhitney": 0.0023,
+    "n_missing": 41
+   },
+   "Assignment share": {
+    "median_observed": 0.744,
+    "median_missing": 0.759,
+    "p_mannwhitney": 0.6271,
+    "n_missing": 41
+   }
+  }
+ },
+ "Assignment grade": {
+  "n_missing": 1,
+  "comparison": {}
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "Materials": {
+  "assign_mean": 0.93,
+  "assign_median": 0.5,
+  "non_mean": 0.64,
+  "non_median": 0.25,
+  "p": 5.311473779880626e-05
+ },
+ "Video conference": {
+  "assign_mean": 2.04,
+  "assign_median": 1.73,
+  "non_mean": 1.35,
+  "non_median": 1.0,
+  "p": 9.501615982588268e-12
+ },
+ "Total actions": {
+  "assign_mean": 14.42,
+  "assign_median": 13.4,
+  "non_mean": 1.99,
+  "non_median": 1.5,
+  "p": 3.426469777871144e-37
+ },
+ "materials_share_assign": 6.3,
+ "materials_share_non": 32.4,
+ "n_assign_units": 35,
+ "n_nonassign_units": 18,
+ "n": 216
+}
